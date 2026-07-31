@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Dark Rounded Container -->
+  <rect width="200" height="200" rx="44" fill="#111111" />
+  
+  <!-- Architectural Vault Arch & V Structure -->
+  <path d="M 50 60 L 100 145 L 150 60 L 128 60 L 100 110 L 72 60 Z" fill="#FFFFFF" />
+  
+  <!-- Luxury Gold Apex Accent -->
+  <circle cx="100" cy="52" r="10" fill="#C89B3C" />
+  <path d="M 100 68 L 112 88 L 88 88 Z" fill="#C89B3C" />
+</svg>
